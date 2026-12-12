@@ -3,10 +3,8 @@
 Electrical engineer moving into **AI operations & automation**: building workflows that combine LLMs, no-code automation and careful evaluation of AI output. Based in Berlin.
 
 ## What I'm working on
-
-- **Content automation for Yeni Vatan Almanya**: an n8n workflow that turns news sources into AI-drafted, human-approved social media posts *(in progress)*
-- **LLM output evaluation**: test sets and scoring rubrics to measure where language models go wrong *(planned)*
-- **Lab test data pipeline**: Python analysis and automated reports for measurement data *(planned)*
+- **[n8n Inquiry Classifier](https://github.com/deniz-karahan/n8n-inquiry-classifier)**: routes customer inquiries for an education and relocation consultancy into topics and drafts a first reply (keyword MVP; LLM classifier and human approval step coming next)
+- Completing the n8n Academy courses (QS101 → N8N101 → N8N102)
 
 ## Background
 
@@ -19,6 +17,7 @@ Electrical engineer moving into **AI operations & automation**: building workflo
 ## Tools
 
 Python · C/C++ · Excel · Git
+
 Currently learning: n8n · LLM APIs (Claude) · REST APIs & JSON
 
 ## Languages
