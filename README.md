@@ -3,7 +3,7 @@
 Electrical engineer moving into **AI operations & automation**: building workflows that combine LLMs, no-code automation and careful evaluation of AI output. Based in Berlin.
 
 ## What I'm working on
-- **[n8n Inquiry Classifier](https://github.com/deniz-karahan/n8n-inquiry-classifier)**: collects customer inquiries via a form, validates and classifies them, drafts a first reply and stores them in a lightweight CRM. Measured baseline: 33% accuracy with keyword rules; next step is an LLM classifier evaluated on the same test set.
+- **[n8n Inquiry Classifier](https://github.com/deniz-karahan/n8n-inquiry-classifier)**: form intake → validation → LLM topic classification → CRM. Raised classification accuracy from 33% (keyword rules) to 100% on a holdout test set with Gemini, evaluated for data leakage and consistency.
 - Completing the n8n Academy courses (QS101 → N8N101 → N8N102)
 
 ## Background
