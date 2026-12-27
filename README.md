@@ -4,8 +4,8 @@ Electrical engineer moving into **AI operations & automation**: building workflo
 
 ## What I'm working on
 - **[n8n Inquiry Classifier](https://github.com/deniz-karahan/n8n-inquiry-classifier)**: form intake → validation → LLM topic classification → CRM. Replacing keyword rules with an LLM raised accuracy from 33% to 100% on hard test cases and from 87% to 100% on an unseen holdout set.
-- Next version (in progress): LLM reply drafts with layered guardrails (rule-based checks, LLM classifier, output filters), tested on unseen adversarial messages
-n8n Academy: QS101 Quickstart ✓ (Dec 2026) · N8N101 in progress
+- Next version (in progress): LLM reply drafts with layered guardrails (rule-based checks, LLM classifier, output filters), tested on unseen adversarial messages.
+- n8n Academy: QS101 Quickstart ✓ (Dec 2026) · N8N101 in progress
 
 ## Background
 
